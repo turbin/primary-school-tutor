@@ -1,0 +1,14 @@
+{
+  "student_id": "stu_001",
+  "name": "示例学生",
+  "grade": 4,
+  "school": "XX小学",
+  "subjects": ["chinese", "math", "english"],
+  "learning_style": "visual",
+  "preferences": {
+    "difficulty": "adaptive",
+    "feedback_frequency": "immediate"
+  },
+  "created_at": "2026-04-01",
+  "last_active": "2026-04-28"
+}

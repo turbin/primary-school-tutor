@@ -1,0 +1,33 @@
+{
+  "student_id": "stu_001",
+  "last_updated": "2026-04-28T10:30:00Z",
+  "subjects": {
+    "chinese": {
+      "kp_001": {
+        "name": "比喻句",
+        "mastery": 0.75,
+        "interactions": 15,
+        "correct_count": 12,
+        "last_practice": "2026-04-28"
+      }
+    },
+    "math": {
+      "kp_101": {
+        "name": "小数乘法",
+        "mastery": 0.65,
+        "interactions": 12,
+        "correct_count": 8,
+        "last_practice": "2026-04-28"
+      }
+    },
+    "english": {
+      "kp_201": {
+        "name": "一般现在时",
+        "mastery": 0.80,
+        "interactions": 20,
+        "correct_count": 18,
+        "last_practice": "2026-04-27"
+      }
+    }
+  }
+}
